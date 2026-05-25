@@ -1,0 +1,5 @@
+bin/
+*.class
+database/*.db
+alerts.txt
+.DS_Store
